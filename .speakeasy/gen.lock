@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: bfe29c99-6e67-43fe-b928-64d6a5ed6aa8
 management:
-  docChecksum: 97462d9393b87f0b4c5ac5e6b954889c
+  docChecksum: d6b58cc76448cfa64daff9aa408a42fb
   docVersion: "2026-05-12"
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 7.2.0
-  configChecksum: 3be8625026c3e7fba62e48952a1b41d4
+  releaseVersion: 7.2.1
+  configChecksum: e6bf0a2bcbf29faf0fed20d34f6166a8
   repoURL: https://github.com/clerk/clerk-sdk-python.git
   installationURL: https://github.com/clerk/clerk-sdk-python.git
   published: true
 persistentEdits:
-  generation_id: 3f2dec05-0e3d-41be-bc36-78d82c6f593e
-  pristine_commit_hash: c929e6aaa750201c9ed1f51c4bb692e351c750ed
-  pristine_tree_hash: 31d04c0cbd87d11385e78c52afafca9360ab49c3
+  generation_id: 4d358f0c-ad28-4b0a-9260-ece38439a901
+  pristine_commit_hash: 4ec62bca6d37ae359d6b6705daa3d2003b7b7d2c
+  pristine_tree_hash: 456be419adb5a5d7e978455f2db6d91ef77f7661
 features:
   python:
     additionalDependencies: 1.1.0
@@ -344,6 +344,10 @@ trackedFiles:
     id: 8c2bb4af3f1d
     last_write_checksum: sha1:5a090af2a876333752d67c911aed5edf711d20ba
     pristine_git_object: d649dcb89e1beec812d86bf23212cf046d1b185e
+  docs/models/clientidmetadatadocumentdetails.md:
+    id: d2332a74272e
+    last_write_checksum: sha1:5fbf5f1b32ea004792feae0d6e99d1eb14320267
+    pristine_git_object: 4d9be1d27858f7b01bbf91c41fc13beb50c7a0ac
   docs/models/cnametarget.md:
     id: 6fec171ae7c4
     last_write_checksum: sha1:be22c763d51e5c2e13f3db64d0bac17dfdc58dbf
@@ -926,8 +930,8 @@ trackedFiles:
     pristine_git_object: b3c04da02ecdc10ba1555ead1406c851d0c9e1fa
   docs/models/createoauthapplicationrequestbody.md:
     id: 45bd6e7b45a9
-    last_write_checksum: sha1:14f41c301739aaeb6f5cf20162441471800b8cf4
-    pristine_git_object: 54b4dfb31e128c3ef7bde05999daa02a425ebd71
+    last_write_checksum: sha1:8ab0f76c6020143f1d8ae2c1223b60c19421adf8
+    pristine_git_object: 351551086bbb8fce9d468b3a19009c14f33cdad1
   docs/models/createorganizationdomainrequest.md:
     id: 0d33f66e0304
     last_write_checksum: sha1:04907af07241cab5f9f1905dce5e32e026aa6ba0
@@ -1824,6 +1828,10 @@ trackedFiles:
     id: e9f0c366c103
     last_write_checksum: sha1:e7c57e1707ae33e1aa6341c91f5cbdd2e9027852
     pristine_git_object: 9052ce97c717c5db4c9380ddf2b4336970b8df6b
+  docs/models/grantedorgs.md:
+    id: 90d3bae34502
+    last_write_checksum: sha1:45ee3ec2ecba4963df635aa89a89be545ef7eb28
+    pristine_git_object: 8953c56eb83ce73abeec65f38227f600f0088faf
   docs/models/grouprolemappings.md:
     id: 19d437b54c27
     last_write_checksum: sha1:f362e244cde61abfa2795264aa953ff0164e10e0
@@ -2030,8 +2038,8 @@ trackedFiles:
     pristine_git_object: 8636a34cbebe7854d21d5411177b838a8c566ce0
   docs/models/listoauthapplicationsrequest.md:
     id: e1a7a4e77c2a
-    last_write_checksum: sha1:a7e5b05353a7bd1ffd86e618aa26b583abe07323
-    pristine_git_object: 42a768cfd3a0874c2241b4148c68bd7cb2de0b6a
+    last_write_checksum: sha1:87d9c16fc24c04184f69070f14a2b94f61d3764c
+    pristine_git_object: 7eae1c534c881f63dce0dc0af40ec20300faa655
   docs/models/listorganizationdomainsrequest.md:
     id: 02c1f0ce56ab
     last_write_checksum: sha1:d3dedff453fa818a3a9b9ac3da0244e45ee7443a
@@ -2280,6 +2288,10 @@ trackedFiles:
     id: 8ec9405c52d6
     last_write_checksum: sha1:9ca7b5c909c81319b8bd638fe6a63a052da80ed2
     pristine_git_object: 36507181b8e839143fd832a30d932c79a532ba92
+  docs/models/metadatastatus.md:
+    id: c62cbdc7e827
+    last_write_checksum: sha1:d038c3fa9479905e200fb4de9e9b814fd409658d
+    pristine_git_object: 05537cb76d3a3800644fb69a3b11d921eb5eb206
   docs/models/mode.md:
     id: 568581cb28bc
     last_write_checksum: sha1:0e735861621939bcae7e16432f073ca570980343
@@ -2318,8 +2330,8 @@ trackedFiles:
     pristine_git_object: d2e8f90a4613d273d778bfea4d11d209d4e6ae13
   docs/models/oauthapplication.md:
     id: d86d5655dcc3
-    last_write_checksum: sha1:ac698665eb07f779e2abb4ee64ad0e4f832cf18e
-    pristine_git_object: a32067de14b6d377f7391fc9eca587ba67fbc1b8
+    last_write_checksum: sha1:75499bcd5896f5e96be4190ee1d0377d4a231066
+    pristine_git_object: a1667b5ee5407d54832bc64f315c28ad5edbdb12
   docs/models/oauthapplicationobject.md:
     id: ece18c7d6b54
     last_write_checksum: sha1:873dfa9f8e09f7cc7a1836777826619637feda61
@@ -2330,20 +2342,36 @@ trackedFiles:
     pristine_git_object: 59da0c4647209a3f9972c680305848ed8cfe0efe
   docs/models/oauthapplicationsettings.md:
     id: 3b1146edc6ce
-    last_write_checksum: sha1:66b8510ef439840a54d540a81ebc180d371f08ce
-    pristine_git_object: 1bcd2f1809a6b15ef36cd352f5a8bd28aadd2b03
+    last_write_checksum: sha1:06840c1c58fe6bd9039a20496cbce91db22b531f
+    pristine_git_object: 987b562f4bc4f9897778f5ff081b301505a53fe1
   docs/models/oauthapplicationsettingsobject.md:
     id: c5770eda5f50
     last_write_checksum: sha1:881988cec4152828cc2cf49463133e8799b84dc5
     pristine_git_object: f26add8e2ee06e38ee277dc23f626772e9ec0010
+  docs/models/oauthapplicationstatus.md:
+    id: 7bee106048d2
+    last_write_checksum: sha1:582b554755cd1d7c8522a6f96385ad06ce96ced1
+    pristine_git_object: 9422357efa993d08d06e8c13dee6f7a8fbe5f893
   docs/models/oauthapplicationwithsecret.md:
     id: 0149fac6c198
-    last_write_checksum: sha1:d9b648aa7f1678bcf5c96ea0523acbc7af322a7e
-    pristine_git_object: d3df4b3a8eac165b20db1e2e73f1ed3e6d60a1d8
+    last_write_checksum: sha1:c680f2e25c0dc6d18cc5e5991e932e7fedb55693
+    pristine_git_object: 5cdbc9a9ca2a30cb276aceb777b45984a41d95a6
+  docs/models/oauthapplicationwithsecretclientidmetadatadocumentdetails.md:
+    id: 3af34a34cbd2
+    last_write_checksum: sha1:7fe758bb992dfd4a5c85a6233c105dd8eb50f535
+    pristine_git_object: c679cc66d780cfb43c035642e1c807d61cee0e4c
+  docs/models/oauthapplicationwithsecretmetadatastatus.md:
+    id: 0c0ccd0ce09f
+    last_write_checksum: sha1:72b6b6400f1edb070c358d930eeef11b5417d6cb
+    pristine_git_object: babb34739ec0ab08e0410f3f59420248760de352
   docs/models/oauthapplicationwithsecretobject.md:
     id: d96235915152
     last_write_checksum: sha1:b16a835ef5545aaac46ee23af2a4d8dd2dcf1b68
     pristine_git_object: 36dc1daa06095402ca8034542d2f2193c868a729
+  docs/models/oauthapplicationwithsecretstatus.md:
+    id: 3d177dc40e56
+    last_write_checksum: sha1:98a139a7e315352b024a5f282f6bff1eb92736c9
+    pristine_git_object: 464a665246770a5825fd9c1bb8bdb2695a702df8
   docs/models/oauthconfig.md:
     id: 702c98bd8aac
     last_write_checksum: sha1:3959eee7c58ac73f86fb0b1bdb6d02c14877b10a
@@ -2794,8 +2822,8 @@ trackedFiles:
     pristine_git_object: 3234d33e4266f012a79e70b35dffb3a39bc2c31d
   docs/models/responsebody1.md:
     id: f324bedb3b30
-    last_write_checksum: sha1:aed1a12a50d7b9b5ede9cb59cb4c775d4f8b3b8a
-    pristine_git_object: 4dfe2c2d37ede7b12223d8a0a3cd3276c6ebad0a
+    last_write_checksum: sha1:b5b494c2aa59c1f906acbf82cbebfbac6966ec99
+    pristine_git_object: 8f272548fd8efaa34080d9c601e1c1b4e42c04a4
   docs/models/responsebody2.md:
     id: 4ee8d6f7504e
     last_write_checksum: sha1:aa84d66cf377e167e57e3443a711dff3f71e9d0f
@@ -2978,8 +3006,8 @@ trackedFiles:
     pristine_git_object: 9d311b22b0c8a10d7cb53bfa19f204ffc576ff7e
   docs/models/revokesessionrequestbody.md:
     id: ece3148fcff3
-    last_write_checksum: sha1:7730a4d9d8d44648454184b397620013e3439727
-    pristine_git_object: 2c41c87a5e32e9dfdbf9b6cd797f725d05e902c5
+    last_write_checksum: sha1:7c09e93d546a5bce0bd16c9e44c1f2d092bed950
+    pristine_git_object: 4f4838cde50e409446f0f32b18813a3a8aff3cbc
   docs/models/revokesignintokenrequest.md:
     id: 238fe3ea9602
     last_write_checksum: sha1:04ac722453560ede07b95c4835564d6f4bddb492
@@ -3502,8 +3530,8 @@ trackedFiles:
     pristine_git_object: d6b1497a325077b36ca32825d15852d03e56bcf6
   docs/models/updateinstanceoauthapplicationsettingsrequestbody.md:
     id: 3f0d1327b7d0
-    last_write_checksum: sha1:388a02a94b28a6d10777827f7c3adcb4eb600ef4
-    pristine_git_object: 14f0fdf25d9e3323b7ca1077fbc6cde866c9b410
+    last_write_checksum: sha1:e53a601bd70f9b3ea9034315444731b98e6e034f
+    pristine_git_object: 096d59293a0da31ca74a21f09409eb9655754a94
   docs/models/updateinstanceorganizationsettingsrequestbody.md:
     id: 2f7feba9be1a
     last_write_checksum: sha1:65cf4fa24922ec829a59eae305060e46328d6093
@@ -3674,8 +3702,8 @@ trackedFiles:
     pristine_git_object: d9255b5e342480d1adc6dc08ba08723252cf4ec0
   docs/models/updateuserrequestbody.md:
     id: 42b8f74ba38a
-    last_write_checksum: sha1:6bc305bf4477af92fce841279be2dcb91c9f4558
-    pristine_git_object: 97789eec08ab8b28897e60415526ead4534f42ca
+    last_write_checksum: sha1:0ece59966b37e6b2e383bdb9f24c2562767e40a1
+    pristine_git_object: 233b84d386bd7a04113624583146217d619d4b42
   docs/models/uploadoauthapplicationlogofile.md:
     id: fa299eb49b9c
     last_write_checksum: sha1:9c8404fcaf30e79a13ac83e7ac6722c75a077b1b
@@ -4318,8 +4346,8 @@ trackedFiles:
     pristine_git_object: e4940d45da7d8af2f48bd6ae31cd786f69871a04
   docs/sdks/instancesettingssdk/README.md:
     id: acfc6e2cdd5f
-    last_write_checksum: sha1:3b88dcaf625cee81ae4c705d675dffedb2759748
-    pristine_git_object: 7a5dfb24bfd69e3155a56f8a303b6f4d9badc2e8
+    last_write_checksum: sha1:b9772ea19f91e56c57ac6cc5e4c7ff6f2e29055d
+    pristine_git_object: 9fa32cca7be9e9f2889a40d94941b36bf2d54b1c
   docs/sdks/invitations/README.md:
     id: 4f20950f4cbf
     last_write_checksum: sha1:96055e47a16d5d91dc61212f2fc6715abc378edf
@@ -4354,12 +4382,12 @@ trackedFiles:
     pristine_git_object: 676e675e33f3843dd2a05710daa40a8c64a19a0f
   docs/sdks/oauthapplicationssdk/README.md:
     id: d49945f94682
-    last_write_checksum: sha1:5230f70417061bec0dececedfe8eb53ebc9f48ba
-    pristine_git_object: da098870759157f89344ae78265df453a7d81a8c
+    last_write_checksum: sha1:1f2c66574b8130a68f18b35f6875b23983f3fc02
+    pristine_git_object: c489bb4ce987373da9f1bddb437a54b51fe2c5a5
   docs/sdks/organizationdomainssdk/README.md:
     id: 76a0872c137f
-    last_write_checksum: sha1:3192f245a59c1d091ce221c4e62bf8ba76cd16d3
-    pristine_git_object: 58bbd5745dfc5dba7851432188291d7db20f3f2d
+    last_write_checksum: sha1:f18eb213aaf3f140fae7259a14b7ca8610ca3b21
+    pristine_git_object: 3f5bb50d02442fadd1aaabe7f8191302270909a4
   docs/sdks/organizationinvitationssdk/README.md:
     id: a75042d035e8
     last_write_checksum: sha1:a9076aa8cf5a86c1fff228a383fef7ad34c8a45f
@@ -4378,8 +4406,8 @@ trackedFiles:
     pristine_git_object: 327f8cee360b2a99686db8635dce0d5b3cfda973
   docs/sdks/organizationssdk/README.md:
     id: bc6106d94add
-    last_write_checksum: sha1:bfd3d636095543a6da9d6dd00286a9845a3022db
-    pristine_git_object: c8aeac380c68e6e2f468bf4db126ca9ad47e27c6
+    last_write_checksum: sha1:77f0ad5f0ee4bd3165f76c5273e0e63290bebb19
+    pristine_git_object: 25fcff68b6fdec106d16785a4f858a35b7b1cf57
   docs/sdks/phonenumbers/README.md:
     id: bfed92f30c8c
     last_write_checksum: sha1:46805e5bcafc3118e9d58990fbb085ff0c8b31d6
@@ -4406,8 +4434,8 @@ trackedFiles:
     pristine_git_object: 81e608305bbd425cc4c7a45a2604680a21c361d3
   docs/sdks/sessions/README.md:
     id: 57ad62844f79
-    last_write_checksum: sha1:312280d4ef846a97fd35c7b9b3ba6846dd86b0b4
-    pristine_git_object: 7c4c219f134638f5115505867953b5bfc8c5d51b
+    last_write_checksum: sha1:47b687973887227d8c38e26aaf3d201a2d7f4b57
+    pristine_git_object: 3e84df4b5d08d43594dfe499375b6a6a454faf5c
   docs/sdks/signintokens/README.md:
     id: 1fc872e39b51
     last_write_checksum: sha1:ee6ad928f6cbba544d17b3b9487716778e61d22b
@@ -4430,8 +4458,8 @@ trackedFiles:
     pristine_git_object: 3b5b06e9e6e00d8c21aa5de0fa5754acec7173d5
   docs/sdks/users/README.md:
     id: 5d80027045fe
-    last_write_checksum: sha1:5835bef2a3f7f0a04879d072feab1803a11a80b0
-    pristine_git_object: d5b555b21631bfcb931db31462fbf187419494c7
+    last_write_checksum: sha1:1738fd29e6634b7b35d33e1459d5ade94d4b2510
+    pristine_git_object: 52fced6d6027dab89b215fe22468a69bb387333b
   docs/sdks/waitlistentriessdk/README.md:
     id: be78acbbb2f4
     last_write_checksum: sha1:08794f1399c6b81cf83ef513816222cb5d12f53c
@@ -4454,8 +4482,8 @@ trackedFiles:
     pristine_git_object: cba5ccf05dcbf79c6476956bc91031196d1e1e0a
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:cadee5f95befee9e4686d904dec74448358d6b2c
-    pristine_git_object: f042c063ae35c966a33e2b6960f191b715a2e8a8
+    last_write_checksum: sha1:e85358bdda84d3963b40d1244bdc3faca6ac73cc
+    pristine_git_object: f2cbd61bc590bd90c07de2a8b799dc133082e697
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:419f10ccc385a29136e599315b61a0aa7a1c3e15
@@ -4482,8 +4510,8 @@ trackedFiles:
     pristine_git_object: ba7b621787df1eb67b8d2eb52c70ab688972267d
   src/clerk_backend_api/_version.py:
     id: 9bcb16a88e08
-    last_write_checksum: sha1:90d560ae9276835ed24782c175a30e3250083877
-    pristine_git_object: 50f92fb6328fb916a700ae0dce05f4eca1542e15
+    last_write_checksum: sha1:7185b23932a75da7bda91d768f772d73e3258273
+    pristine_git_object: b3db938523e1febac6d3d02e8ed91e8172bbc831
   src/clerk_backend_api/actortokens.py:
     id: 3b3f89863233
     last_write_checksum: sha1:af788fb5e78e5af29c439ce0b9e3bb42c50c00a6
@@ -4586,8 +4614,8 @@ trackedFiles:
     pristine_git_object: 489edf6b92702ca84d4b926de4c5690c69172809
   src/clerk_backend_api/models/__init__.py:
     id: 97d9388d85c1
-    last_write_checksum: sha1:a0d230429ff8b1771322b553ed2188eed5a72205
-    pristine_git_object: 7e54890cb9a0c24a7c211311322e56ed5f36fb80
+    last_write_checksum: sha1:011e9bf9f0a591ed8bbfee3ea167bfa7882fa530
+    pristine_git_object: 7772f7db59e652cfc52379faa280b4b1bff9b47f
   src/clerk_backend_api/models/_verificationresponse.py:
     id: 60d0443bfa2c
     last_write_checksum: sha1:9e6603b5dbfc7eb4fd12e53372abbe4cec316195
@@ -4878,8 +4906,8 @@ trackedFiles:
     pristine_git_object: 68ab8701b7d153ad6a6b60d80ce2b33e568eb2a8
   src/clerk_backend_api/models/createoauthapplicationop.py:
     id: 7793e4c722dc
-    last_write_checksum: sha1:e16d63a8d3787c394c8a0301e9646e8294dbaf34
-    pristine_git_object: 273de1af86310d4ffd3af7bc77e55aa7ba708f58
+    last_write_checksum: sha1:6d42c5f47c42028e4be2c4ab04d9c76b63b18b96
+    pristine_git_object: d28b7de0496c4a726b374c6c72b0b3369df6a31e
   src/clerk_backend_api/models/createorganizationdomainop.py:
     id: 5a6ae0dba9f8
     last_write_checksum: sha1:a08dcfbf69241f7c0a27e6e4b181cdb72f72f97a
@@ -5478,8 +5506,8 @@ trackedFiles:
     pristine_git_object: 34226bf97bbe29b17412236d0cb01e8a09942963
   src/clerk_backend_api/models/listoauthapplicationsop.py:
     id: aed7918b5db5
-    last_write_checksum: sha1:2f9ddabd587e6bbfd88896657e2d832da3dfe03c
-    pristine_git_object: dde0bbc6498047f62808fded181077f1782e984c
+    last_write_checksum: sha1:4a9ae124646ce6e05ef9608b4e31b6d52a1cd52f
+    pristine_git_object: 94bd7b084d9996ec2af178b4c2050215a2151935
   src/clerk_backend_api/models/listorganizationdomainsop.py:
     id: 189f8d296b8c
     last_write_checksum: sha1:351bee01b8213a72686a2ee429c463fde09edd39
@@ -5654,20 +5682,20 @@ trackedFiles:
     pristine_git_object: 00e35727ad8a1752e3ab6d69bd50ebdf1b97881e
   src/clerk_backend_api/models/oauthapplication.py:
     id: b6e3060aaf0e
-    last_write_checksum: sha1:861f34b79fc4c1da31698d9c9f08c1e2b2bf15be
-    pristine_git_object: 2deff18b401ab13020a6b5bd6051476344b1869e
+    last_write_checksum: sha1:6f70a1225f9c16fcce299878e6cec9e1491441bf
+    pristine_git_object: 3c765035cd0fe768b045e460fd2551351e35a4c6
   src/clerk_backend_api/models/oauthapplications.py:
     id: 4c7ac174fede
     last_write_checksum: sha1:01c2a0f4dd55cf4f559906d17c750ca4dccd61e8
     pristine_git_object: 879adb3b3327e233c4d252e3f0e8650bd55e4f45
   src/clerk_backend_api/models/oauthapplicationsettings.py:
     id: f775c0a6f413
-    last_write_checksum: sha1:ec282aadce97e5eb4624b0a003181522707e2d94
-    pristine_git_object: 41a98cf3f6d0cfbd350ca477831c5cb2910ed02a
+    last_write_checksum: sha1:84b1cda537e471a9d38f242914be2220d8548373
+    pristine_git_object: 369654a9a2745d2f340758b490fa3f43634b5f10
   src/clerk_backend_api/models/oauthapplicationwithsecret.py:
     id: 924cea7b78d6
-    last_write_checksum: sha1:67a2688d1f835f9e8e40c478a37bf1bb28213712
-    pristine_git_object: 2ac8fb734ddb80c306f417c3f18ebab2cd4221ee
+    last_write_checksum: sha1:025dd03924d250b1288a90b26a2ec3854b76a8bc
+    pristine_git_object: 816feed6e6117b4d0856e84714de95408b7bb126
   src/clerk_backend_api/models/organization.py:
     id: 80ef72d7e4bf
     last_write_checksum: sha1:7e0294cd5334a09220b7cd1532f38274d2ad0165
@@ -5890,8 +5918,8 @@ trackedFiles:
     pristine_git_object: 4b81bb8b443c66142cceeda085723467957e8ef6
   src/clerk_backend_api/models/revokesessionop.py:
     id: a53d54983847
-    last_write_checksum: sha1:8a043599f2ee1065860bf1e7a9de2f7418533760
-    pristine_git_object: 0a04cef6f98ebb680f56dc4ad689c90efacef6be
+    last_write_checksum: sha1:29f58c3555cc2bc092d8687e34fa8f313924a437
+    pristine_git_object: 509d4d545e825fecc3889c6be41f22a1c53e02e9
   src/clerk_backend_api/models/revokesignintokenop.py:
     id: 86693d1849e4
     last_write_checksum: sha1:d4064e52c30d092ab815d1fa099d95fb799796d3
@@ -6118,8 +6146,8 @@ trackedFiles:
     pristine_git_object: 459ec56b1339c950dbdb7bda8723139dd0e7c4b9
   src/clerk_backend_api/models/updateinstanceoauthapplicationsettingsop.py:
     id: 78731c1e424a
-    last_write_checksum: sha1:065a19959ccf602acc8ffb7397690a36e5803bd4
-    pristine_git_object: af502feea79ea93c58544e36273b50ee344b3379
+    last_write_checksum: sha1:5b19b31c99208f062bbe9e0890bd3063562366f4
+    pristine_git_object: 3ea8634bc7fa3fd3a3b035204252362c29292c4b
   src/clerk_backend_api/models/updateinstanceop.py:
     id: 40af0297ff55
     last_write_checksum: sha1:33a3f26ee3d472e5df0c420e8c5dd1cfb2c07eba
@@ -6206,8 +6234,8 @@ trackedFiles:
     pristine_git_object: 4d8a699364aa451400c9f1b43e1f7655ec93cde0
   src/clerk_backend_api/models/updateuserop.py:
     id: ef223ada8638
-    last_write_checksum: sha1:27e3766c036c9e17c638b2aed0e57e477d0af21a
-    pristine_git_object: 8e0e2ebe17dbd45d16e91d99a503abca81f703a5
+    last_write_checksum: sha1:fb22ec74f1e0ea23fbbf23fe86bb683d9497eb21
+    pristine_git_object: acbf6b595d6b3eae9c188985bac2be95c389fa54
   src/clerk_backend_api/models/uploadoauthapplicationlogoop.py:
     id: 1d89c357970b
     last_write_checksum: sha1:e51949a05f03d578a306ee049cd1281de07ec5ec
@@ -6274,8 +6302,8 @@ trackedFiles:
     pristine_git_object: 8a656de5f0283fc15cc8780bde76e227f09f17d8
   src/clerk_backend_api/models/verifyoauthaccesstokenop.py:
     id: 6a9c59621174
-    last_write_checksum: sha1:430ceb15deea702fb82f1ba76b42f19792ed1b45
-    pristine_git_object: cebce2be585b102e3fb62cdb68498e7df2db5350
+    last_write_checksum: sha1:570bdf85ddeeaa37726450ce977e6221a8d6eef8
+    pristine_git_object: 5a880f790f283751d32cbc76117f03b3669317f9
   src/clerk_backend_api/models/verifyorganizationdomainownershipop.py:
     id: d11209e1aa1d
     last_write_checksum: sha1:adff5aa3d4cb5ba2630a8c83a94ee3e83328f699
@@ -6306,12 +6334,12 @@ trackedFiles:
     pristine_git_object: 8a1645cbb854bc36196ddab791ad4d05fe4bd431
   src/clerk_backend_api/oauthapplications_sdk.py:
     id: ba92518ed381
-    last_write_checksum: sha1:1c6282cd7cbfa9ac1fd4399453a5225597fead9b
-    pristine_git_object: 6828fcff9c6738f8dbd26a56fd0a9c93185c2318
+    last_write_checksum: sha1:567782b4cb369bad93c027bbe8f483e77edd63e7
+    pristine_git_object: 86f59217fc887817d96c83f025463bda3f8d29f6
   src/clerk_backend_api/organizationdomains_sdk.py:
     id: b3594639c697
-    last_write_checksum: sha1:79a6ae1eea25537fd8896f6db4e5955b5d34cd4c
-    pristine_git_object: 1858ccf63cd5550dbf7fc72aade18f5af4f78b46
+    last_write_checksum: sha1:34200d354110788d02e5909da4ee6d515821a2f3
+    pristine_git_object: 30c77a7c81c8018dcafd1f07c24445b902e4c3eb
   src/clerk_backend_api/organizationinvitations_sdk.py:
     id: 4ff208f271e3
     last_write_checksum: sha1:7e975f83eea8040e51ddbba4cbb7390401911dce
@@ -6330,8 +6358,8 @@ trackedFiles:
     pristine_git_object: 30345824bb452973ed170c26311d2f5f0e75eaef
   src/clerk_backend_api/organizations_sdk.py:
     id: bab9dfd5e53d
-    last_write_checksum: sha1:a3b1e0493e1f06c6d4af3bc325c27c06594e053b
-    pristine_git_object: eae6d168c6cc1ed0efe154dd768a0cb03e6df218
+    last_write_checksum: sha1:132140f2a55fc86883ced1540e108ac50bee34e2
+    pristine_git_object: 738b4e0f2ee4e2c2cc10655a166715a07cf1bb57
   src/clerk_backend_api/phonenumbers.py:
     id: 33263264377c
     last_write_checksum: sha1:e28c1fdc691754a63ec92b08cf211feabfc7a6bd
@@ -6370,8 +6398,8 @@ trackedFiles:
     pristine_git_object: 0ec9fe26aaf37bdd2aceaebf9f0c6fb69f10ecc0
   src/clerk_backend_api/sessions.py:
     id: 170442df3cba
-    last_write_checksum: sha1:fc122d846af300758ce3e06ca07bc2b8ba1fd07b
-    pristine_git_object: 02d1c9d1d94bd7220c8bf803d16b48da959d3403
+    last_write_checksum: sha1:f73b03e534057fe85e98c9b77b7da9f813dbd603
+    pristine_git_object: 0cc02f21668a3579a80015a5d76b7767052934ab
   src/clerk_backend_api/signintokens.py:
     id: 00da479d394d
     last_write_checksum: sha1:56198332a5ade18a91019c98f10fb834dc5da535
@@ -6406,8 +6434,8 @@ trackedFiles:
     pristine_git_object: 5ca5fdd558ea6d8d8d39cb9ff7877984fd7d63da
   src/clerk_backend_api/users.py:
     id: 6f835640685a
-    last_write_checksum: sha1:d362012e3efd7d809916c1fd9473d01c4ab52da0
-    pristine_git_object: f82359a951439da7f30606b8506ab5685e18bd06
+    last_write_checksum: sha1:dac847da4c254dcf4fa437b9e8fb95787a433262
+    pristine_git_object: b879fdeb3f8d76564ecb96f3d942c98f0273321f
   src/clerk_backend_api/utils/__init__.py:
     id: a8b67e49e50a
     last_write_checksum: sha1:370ec05f8793eddc69ee21a4df8fb1b08d11561d
@@ -6672,7 +6700,7 @@ examples:
         path:
           session_id: "sess_1234567890abcdef"
       requestBody:
-        application/json: {"reset_client_trust": false}
+        application/json: {"reset_device_trust": false, "reset_client_trust": false}
       responses:
         "200":
           application/json: {"object": "session", "id": "sess_123456789abcd", "user_id": "user_123456789abcd", "client_id": "client_123456789abcd", "actor": null, "status": "active", "last_active_organization_id": "org_123456789abcd", "last_active_at": 1622471123, "latest_activity": {"object": "<value>", "id": "<id>", "device_type": "<value>", "is_mobile": false, "browser_name": "<value>", "browser_version": "<value>", "ip_address": "144.245.103.78", "city": "South Carlee", "country": "Senegal"}, "expire_at": 1685471123, "abandon_at": 1630471123, "updated_at": 1622532323, "created_at": 1622470000, "tasks": [{"key": "<key>"}, {"key": "<key>"}, {"key": "<key>"}]}
@@ -6953,7 +6981,7 @@ examples:
         path:
           user_id: "usr_1"
       requestBody:
-        application/json: {"external_id": "ext_123", "first_name": "Jane", "last_name": "Doe", "locale": "nl", "timezone": "Asia/Oral", "primary_email_address_id": "eml_12345", "notify_primary_email_address_changed": true, "primary_phone_number_id": "phn_67890", "primary_web3_wallet_id": "wlt_123", "username": "janedoe", "profile_image_id": "img_789", "password": "secretPass123!", "password_digest": "$argon2i$v=19$m=4096,t=3,p=1$4t6CL3P7YiHBtwESXawI8Hm20zJj4cs7/4/G3c187e0$m7RQFczcKr5bIR0IIxbpO2P0tyrLjf3eUW3M3QSwnLc", "password_hasher": "<value>", "skip_password_checks": false, "sign_out_of_other_sessions": true, "reset_client_trust": false, "totp_secret": "ABCD1234EFGH5678", "backup_codes": ["123456", "654321"], "delete_self_enabled": true, "create_organization_enabled": false, "legal_accepted_at": "<value>", "skip_legal_checks": false, "create_organizations_limit": 824457, "created_at": "2021-04-05T14:30:00.000Z", "bypass_client_trust": false}
+        application/json: {"external_id": "ext_123", "first_name": "Jane", "last_name": "Doe", "locale": "nl", "timezone": "Asia/Oral", "primary_email_address_id": "eml_12345", "notify_primary_email_address_changed": true, "primary_phone_number_id": "phn_67890", "primary_web3_wallet_id": "wlt_123", "username": "janedoe", "profile_image_id": "img_789", "password": "secretPass123!", "password_digest": "$argon2i$v=19$m=4096,t=3,p=1$4t6CL3P7YiHBtwESXawI8Hm20zJj4cs7/4/G3c187e0$m7RQFczcKr5bIR0IIxbpO2P0tyrLjf3eUW3M3QSwnLc", "password_hasher": "<value>", "skip_password_checks": false, "sign_out_of_other_sessions": true, "reset_device_trust": false, "totp_secret": "ABCD1234EFGH5678", "backup_codes": ["123456", "654321"], "delete_self_enabled": true, "create_organization_enabled": false, "legal_accepted_at": "<value>", "skip_legal_checks": false, "create_organizations_limit": 824457, "created_at": "2021-04-05T14:30:00.000Z", "bypass_client_trust": false}
       responses:
         "200":
           application/json: {"id": "user_id_123", "object": "user", "external_id": "external_user_id_123", "primary_email_address_id": "email_id_123", "primary_phone_number_id": "phone_id_123", "primary_web3_wallet_id": "wallet_id_123", "username": "john_doe", "first_name": "John", "last_name": "Doe", "locale": "da", "timezone": "Europe/Sarajevo", "image_url": "https://example.com/new-profile.jpg", "has_image": true, "public_metadata": {"role": "admin"}, "private_metadata": {"ssn": "123-45-6789"}, "unsafe_metadata": {"theme": "dark"}, "email_addresses": [{"id": "email_id_123", "object": "email_address", "email_address": "john.doe@example.com", "reserved": false, "verification": {"object": "verification_admin", "status": "verified", "strategy": "admin", "attempts": 232556, "expire_at": 715922, "verified_at_client": "<value>"}, "linked_to": [{"type": "oauth_google", "id": "link_12345"}], "matches_sso_connection": false, "created_at": 1609459200, "updated_at": 1609459200}], "phone_numbers": [{"id": "phone_id_123", "object": "phone_number", "phone_number": "+12345678901", "reserved_for_second_factor": false, "default_second_factor": true, "reserved": false, "verification": {"object": "verification_admin", "status": "verified", "strategy": "admin", "attempts": 2, "expire_at": 1622852400, "verified_at_client": "<value>"}, "linked_to": [{"type": "oauth_google", "id": "link_id_123"}], "backup_codes": ["code1", "code2", "code3"], "created_at": 1609459200, "updated_at": 1609459200}], "web3_wallets": [{"id": "wallet_id_123", "object": "web3_wallet", "web3_wallet": "0x123456789abcdef", "verification": {"object": "verification_admin", "status": "verified", "strategy": "admin", "attempts": null, "expire_at": null, "verified_at_client": "<value>"}, "created_at": 1609459200, "updated_at": 1609459200}], "passkeys": [{"id": "passkey_id_123", "object": "passkey", "name": "My Passkey", "last_used_at": 1615852800, "verification": {"object": "verification_passkey", "status": "verified", "strategy": "passkey", "nonce": "nonce", "message": "<value>", "attempts": null, "expire_at": null, "verified_at_client": "<value>"}}], "password_enabled": true, "two_factor_enabled": true, "totp_enabled": true, "backup_code_enabled": true, "mfa_enabled_at": 1615852800, "mfa_disabled_at": null, "password_last_updated_at": 625102, "external_accounts": [{"object": "facebook_account", "id": "ext_account_id_123", "provider": "Facebook", "identification_id": "<id>", "provider_user_id": "<id>", "approved_scopes": "<value>", "email_address": "Aubree_Ernser44@gmail.com", "email_address_verified": false, "first_name": "Wilson", "last_name": "Dicki", "image_url": "https://interesting-airline.org", "username": "Giovani56", "phone_number": "(648) 722-7745 x34591", "public_metadata": {}, "label": "<value>", "created_at": 713891, "updated_at": 906707, "verification": {"object": "verification_google_one_tap", "status": "verified", "strategy": "google_one_tap", "expire_at": 1615462399, "attempts": 1, "verified_at_client": "<value>", "error": null}, "user_id": "user_id_at_provider"}], "saml_accounts": [{"id": "saml_account_id_123", "object": "saml_account", "provider": "SAML Provider", "active": true, "email_address": "user@example.com", "first_name": "John", "last_name": "Doe", "provider_user_id": "prov_user_id_123", "last_authenticated_at": 549643, "public_metadata": {"department": "IT"}, "verification": {"object": "verification_saml", "status": "verified", "strategy": "saml", "external_verification_redirect_url": "https://example.com/saml_callback", "error": null, "expire_at": 1622852400, "attempts": null, "verified_at_client": "<value>"}, "saml_connection": null}], "enterprise_accounts": [{"id": "<id>", "object": "enterprise_account", "protocol": "saml", "provider": "<value>", "active": false, "email_address": "Heath23@yahoo.com", "first_name": "Jason", "last_name": "Jaskolski", "provider_user_id": "<id>", "enterprise_connection_id": "<id>", "public_metadata": {"key": "<value>"}, "verification": {"object": "verification_ticket", "status": "unverified", "strategy": "ticket", "attempts": null, "expire_at": 935960, "verified_at_client": "<value>"}, "enterprise_connection": {"id": "<id>", "protocol": "<value>", "provider": "<value>", "name": "<value>", "logo_public_url": "https://reckless-patroller.info/", "domains": [], "active": false, "sync_user_attributes": false, "allow_subdomains": true, "allow_idp_initiated": false, "disable_additional_identifications": false, "created_at": 870621, "updated_at": 566438}, "last_authenticated_at": 176125}], "organization_memberships": [{"id": "org_mem_123", "object": "organization_membership", "role": "member", "role_name": "<value>", "permissions": ["read", "write"], "public_metadata": {}, "private_metadata": {}, "organization": {"object": "organization", "id": "org_123", "name": "Acme Corp", "slug": "acme-corp", "image_url": "https://scornful-testing.biz/", "has_image": true, "members_count": 150, "missing_member_with_elevated_permissions": false, "pending_invitations_count": 170674, "max_allowed_memberships": 300, "admin_delete_enabled": true, "self_serve_sso_enabled": false, "self_serve_directory_sync_enabled": false, "public_metadata": {"public_info": "Info visible to everyone"}, "private_metadata": {"internal_use_only": "Sensitive data"}, "created_by": "user_123456", "created_at": 1625078400, "updated_at": 1625164800, "last_active_at": 932833, "role_set_key": "<value>"}, "public_user_data": {"user_id": "<id>", "first_name": null, "last_name": "Smitham", "profile_image_url": "https://wee-jacket.com", "image_url": "https://shoddy-cassava.org", "has_image": true, "identifier": "<value>", "username": "Bruce61", "banned": true, "deprovisioned": true}, "created_at": 1625078400, "updated_at": 1625164800}], "last_sign_in_at": 1622852400, "banned": false, "locked": false, "deprovisioned": false, "lockout_expires_in_seconds": null, "verification_attempts_remaining": 5, "updated_at": 1622852400, "created_at": 1609459200, "delete_self_enabled": true, "create_organization_enabled": true, "create_organizations_limit": 940474, "last_active_at": 1700690400000, "legal_accepted_at": 1700690400000, "bypass_client_trust": false, "directories": [{"id": "<id>", "directory_name": "<value>", "provider": "<value>", "enterprise_connection_id": "<id>", "groups": [{"id": "<id>", "display_name": "Reece70"}], "directory_id": "<id>", "directory_enabled": true, "external_id": "<id>"}]}
@@ -7933,18 +7961,19 @@ examples:
           offset: 10
           order_by: "+created_at"
           name_query: "<value>"
+          client_id_metadata_document: false
       responses:
         "200":
-          application/json: {"data": [{"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://kosher-volleyball.biz", "client_image_url": "https://exalted-impact.biz", "dynamically_registered": false, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://kosher-volleyball.biz", "token_exchange_enabled": true, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://kosher-volleyball.biz", "token_introspection_url": "https://realistic-designation.info/", "created_at": 1609459200, "updated_at": 1612137600}], "total_count": 1}
+          application/json: {"data": [{"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://kosher-volleyball.biz", "client_image_url": "https://exalted-impact.biz", "dynamically_registered": false, "client_id_metadata_document": true, "client_id_metadata_document_details": {"pre_registered": true, "status": "blocked", "metadata_status": "ok", "metadata_fetched_at": 668196, "metadata_error": "<value>"}, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://kosher-volleyball.biz", "token_exchange_enabled": true, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://kosher-volleyball.biz", "token_introspection_url": "https://realistic-designation.info/", "created_at": 1609459200, "updated_at": 1612137600}], "total_count": 1}
         "400":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   CreateOAuthApplication:
     speakeasy-default-create-O-auth-application:
       requestBody:
-        application/json: {"name": "Example App", "redirect_uris": ["<value 1>"], "scopes": "profile email public_metadata", "consent_screen_enabled": true, "pkce_required": false, "audience_uri": "https://familiar-sport.info/", "token_exchange_enabled": true, "adopt_audience_resource": true, "device_authorization_grant_enabled": false, "public": true}
+        application/json: {"name": "Example App", "client_id_metadata_document_url": "https://mcp-client.example.com/oauth/client-metadata.json", "redirect_uris": ["<value 1>"], "scopes": "profile email public_metadata", "consent_screen_enabled": true, "pkce_required": false, "audience_uri": "https://familiar-sport.info/", "token_exchange_enabled": true, "adopt_audience_resource": true, "device_authorization_grant_enabled": false, "public": true}
       responses:
         "200":
-          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://familiar-sport.info/", "client_image_url": "https://colorful-collectivization.biz/", "dynamically_registered": false, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://fragrant-pinstripe.biz/", "token_exchange_enabled": true, "device_authorization_grant_enabled": true, "public": false, "scopes": "profile email", "redirect_uris": ["<value 1>"], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://huge-guide.info", "token_introspection_url": "https://dazzling-elver.net/", "created_at": 1609459200, "updated_at": 1612137600, "client_secret": "secretXYZ123"}
+          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://familiar-sport.info/", "client_image_url": "https://colorful-collectivization.biz/", "dynamically_registered": false, "client_id_metadata_document": true, "client_id_metadata_document_details": {"pre_registered": true, "status": "blocked", "metadata_status": "error", "metadata_fetched_at": 359561, "metadata_error": "<value>"}, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://fragrant-pinstripe.biz/", "token_exchange_enabled": true, "device_authorization_grant_enabled": true, "public": false, "scopes": "profile email", "redirect_uris": ["<value 1>"], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://huge-guide.info", "token_introspection_url": "https://dazzling-elver.net/", "created_at": 1609459200, "updated_at": 1612137600, "client_secret": "secretXYZ123"}
         "400":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   GetOAuthApplication:
@@ -7954,7 +7983,7 @@ examples:
           oauth_application_id: "oauth_app_12345"
       responses:
         "200":
-          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://profitable-yin.name/", "client_image_url": "https://eminent-warming.com", "dynamically_registered": true, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://profitable-yin.name/", "token_exchange_enabled": true, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://profitable-yin.name/", "token_introspection_url": "https://remorseful-declaration.org/", "created_at": 1609459200, "updated_at": 1612137600}
+          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://profitable-yin.name/", "client_image_url": "https://eminent-warming.com", "dynamically_registered": true, "client_id_metadata_document": true, "client_id_metadata_document_details": {"pre_registered": false, "status": "blocked", "metadata_status": "error", "metadata_fetched_at": 678766, "metadata_error": "<value>"}, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://profitable-yin.name/", "token_exchange_enabled": true, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://profitable-yin.name/", "token_introspection_url": "https://remorseful-declaration.org/", "created_at": 1609459200, "updated_at": 1612137600}
         "403":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   UpdateOAuthApplication:
@@ -7966,7 +7995,7 @@ examples:
         application/json: {"name": "Updated OAuth App Name", "redirect_uris": null, "scopes": "profile email public_metadata private_metadata", "consent_screen_enabled": null, "pkce_required": null, "audience_uri": null, "token_exchange_enabled": true, "adopt_audience_resource": true, "device_authorization_grant_enabled": true, "public": null}
       responses:
         "200":
-          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://grimy-saw.info", "client_image_url": "https://each-peninsula.name", "dynamically_registered": false, "consent_screen_enabled": false, "pkce_required": true, "audience_uri": "https://slow-premeditation.biz/", "token_exchange_enabled": false, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": ["<value 1>"], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://grimy-saw.info", "token_introspection_url": "https://runny-curl.name", "created_at": 1609459200, "updated_at": 1612137600}
+          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://grimy-saw.info", "client_image_url": "https://each-peninsula.name", "dynamically_registered": false, "client_id_metadata_document": true, "client_id_metadata_document_details": null, "consent_screen_enabled": false, "pkce_required": true, "audience_uri": "https://slow-premeditation.biz/", "token_exchange_enabled": false, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": ["<value 1>"], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://grimy-saw.info", "token_introspection_url": "https://runny-curl.name", "created_at": 1609459200, "updated_at": 1612137600}
         "400":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   DeleteOAuthApplication:
@@ -7986,7 +8015,7 @@ examples:
           oauth_application_id: "oauth_application_12345"
       responses:
         "200":
-          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://avaricious-puritan.name", "client_image_url": "https://ill-fated-sonar.com/", "dynamically_registered": true, "consent_screen_enabled": false, "pkce_required": true, "audience_uri": "https://avaricious-puritan.name", "token_exchange_enabled": true, "device_authorization_grant_enabled": true, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://avaricious-puritan.name", "token_introspection_url": "https://exalted-gown.net/", "created_at": 1609459200, "updated_at": 1612137600, "client_secret": "secretXYZ123"}
+          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://avaricious-puritan.name", "client_image_url": "https://ill-fated-sonar.com/", "dynamically_registered": true, "client_id_metadata_document": true, "client_id_metadata_document_details": {"pre_registered": true, "status": "blocked", "metadata_status": "error", "metadata_fetched_at": 240829, "metadata_error": "<value>"}, "consent_screen_enabled": false, "pkce_required": true, "audience_uri": "https://avaricious-puritan.name", "token_exchange_enabled": true, "device_authorization_grant_enabled": true, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://avaricious-puritan.name", "token_introspection_url": "https://exalted-gown.net/", "created_at": 1609459200, "updated_at": 1612137600, "client_secret": "secretXYZ123"}
         "403":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   ListSAMLConnections:
@@ -8294,7 +8323,7 @@ examples:
         application/json: {"access_token": "XXXXXXXXXXXXXX"}
       responses:
         "200":
-          application/json: {"object": "clerk_idp_oauth_access_token", "id": "oat_0ef5a7a33d87ed87ee7954c845d80450", "client_id": "client_2xhFjEI5X2qWRvtV13BzSj8H6Dk", "subject": "user_2xhFjEI5X2qWRvtV13BzSj8H6Dk", "scopes": ["read", "write"], "aud": ["https://api.example.com"], "act": {"iss": "https://clerk.example.com", "sub": "client_2xhFjEI5X2qWRvtV13BzSj8H6Dk", "act": {"iss": "https://clerk.example.com", "sub": "client_3yiGkFJ6Y3rXSwuW24CaTk9I7El"}}, "revoked": false, "revocation_reason": "Revoked by user", "expired": false, "expiration": 1716883200, "created_at": 1716883200, "updated_at": 1716883200}
+          application/json: {"object": "clerk_idp_oauth_access_token", "id": "oat_0ef5a7a33d87ed87ee7954c845d80450", "client_id": "client_2xhFjEI5X2qWRvtV13BzSj8H6Dk", "subject": "user_2xhFjEI5X2qWRvtV13BzSj8H6Dk", "scopes": ["read", "write"], "aud": ["https://api.example.com"], "act": {"iss": "https://clerk.example.com", "sub": "client_2xhFjEI5X2qWRvtV13BzSj8H6Dk", "act": {"iss": "https://clerk.example.com", "sub": "client_3yiGkFJ6Y3rXSwuW24CaTk9I7El"}}, "org_id": "<id>", "granted_orgs": [{"id": "<id>", "name": "<value>"}], "revoked": false, "revocation_reason": "Revoked by user", "expired": false, "expiration": 1716883200, "created_at": 1716883200, "updated_at": 1716883200}
         "400":
           application/json: {"errors": []}
         "404":
@@ -8971,14 +9000,14 @@ examples:
     speakeasy-default-get-instance-O-auth-application-settings:
       responses:
         "200":
-          application/json: {"object": "oauth_application_settings", "dynamic_oauth_client_registration": false, "dynamic_client_allowed_scopes": ["<value 1>", "<value 2>", "<value 3>"], "default_scopes": ["<value 1>", "<value 2>"], "oauth_jwt_access_tokens": false, "aud_claim_enabled": false, "aud_claim_refresh_backfill_enabled": false, "pkce_required": true, "client_id_metadata_documents_advertised": false, "client_id_metadata_documents_only_allow_pre_registered_clients": false, "client_id_metadata_documents_block_implicitly_allowed_clients": true}
+          application/json: {"object": "oauth_application_settings", "dynamic_oauth_client_registration": false, "dynamic_client_allowed_scopes": ["<value 1>", "<value 2>", "<value 3>"], "default_scopes": ["<value 1>", "<value 2>"], "oauth_jwt_access_tokens": false, "aud_claim_enabled": false, "aud_claim_refresh_backfill_enabled": false, "pkce_required": true, "revoke_oauth_grants_on_session_end": false, "client_id_metadata_documents_advertised": false, "client_id_metadata_documents_only_allow_pre_registered_clients": false, "client_id_metadata_documents_block_implicitly_allowed_clients": true}
   UpdateInstanceOAuthApplicationSettings:
     speakeasy-default-update-instance-O-auth-application-settings:
       requestBody:
-        application/json: {"dynamic_oauth_client_registration": false, "dynamic_client_allowed_scopes": ["<value 1>", "<value 2>", "<value 3>"], "default_scopes": ["<value 1>", "<value 2>", "<value 3>"], "oauth_jwt_access_tokens": true, "aud_claim_enabled": true, "aud_claim_refresh_backfill_enabled": false, "pkce_required": false, "client_id_metadata_documents_advertised": true, "client_id_metadata_documents_only_allow_pre_registered_clients": false, "client_id_metadata_documents_block_implicitly_allowed_clients": false}
+        application/json: {"dynamic_oauth_client_registration": false, "dynamic_client_allowed_scopes": ["<value 1>", "<value 2>", "<value 3>"], "default_scopes": ["<value 1>", "<value 2>", "<value 3>"], "oauth_jwt_access_tokens": true, "aud_claim_enabled": true, "aud_claim_refresh_backfill_enabled": false, "pkce_required": false, "revoke_oauth_grants_on_session_end": false, "client_id_metadata_documents_advertised": true, "client_id_metadata_documents_only_allow_pre_registered_clients": false, "client_id_metadata_documents_block_implicitly_allowed_clients": false}
       responses:
         "200":
-          application/json: {"object": "oauth_application_settings", "dynamic_oauth_client_registration": false, "dynamic_client_allowed_scopes": ["<value 1>"], "default_scopes": ["<value 1>"], "oauth_jwt_access_tokens": false, "aud_claim_enabled": false, "aud_claim_refresh_backfill_enabled": false, "pkce_required": true, "client_id_metadata_documents_advertised": false, "client_id_metadata_documents_only_allow_pre_registered_clients": false, "client_id_metadata_documents_block_implicitly_allowed_clients": true}
+          application/json: {"object": "oauth_application_settings", "dynamic_oauth_client_registration": false, "dynamic_client_allowed_scopes": ["<value 1>"], "default_scopes": ["<value 1>"], "oauth_jwt_access_tokens": false, "aud_claim_enabled": false, "aud_claim_refresh_backfill_enabled": false, "pkce_required": true, "revoke_oauth_grants_on_session_end": false, "client_id_metadata_documents_advertised": false, "client_id_metadata_documents_only_allow_pre_registered_clients": false, "client_id_metadata_documents_block_implicitly_allowed_clients": true}
         "422":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   GetOrganizationBillingCreditBalance:
@@ -9157,7 +9186,7 @@ examples:
         multipart/form-data: {"uploader_user_id": "<id>", "file": "x-file: example.file"}
       responses:
         "200":
-          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://private-hoof.info", "client_image_url": "https://honorable-cod.name", "dynamically_registered": true, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://private-hoof.info", "token_exchange_enabled": false, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://mature-sport.biz", "token_introspection_url": "https://indolent-impact.biz/", "created_at": 1609459200, "updated_at": 1612137600}
+          application/json: {"object": "oauth_application", "id": "oauth_app_1234", "instance_id": "instance_5678", "name": "Example OAuth App", "client_id": "client_12345", "client_uri": "https://private-hoof.info", "client_image_url": "https://honorable-cod.name", "dynamically_registered": true, "client_id_metadata_document": true, "client_id_metadata_document_details": {"pre_registered": false, "status": "implicitly_allowed", "metadata_status": "error", "metadata_fetched_at": 998713, "metadata_error": "<value>"}, "consent_screen_enabled": true, "pkce_required": true, "audience_uri": "https://private-hoof.info", "token_exchange_enabled": false, "device_authorization_grant_enabled": false, "public": false, "scopes": "profile email", "redirect_uris": [], "callback_url": "https://example.com/oauth/callback", "authorize_url": "https://example.com/authorize", "token_fetch_url": "https://example.com/oauth/token", "user_info_url": "https://example.com/userinfo", "discovery_url": "https://mature-sport.biz", "token_introspection_url": "https://indolent-impact.biz/", "created_at": 1609459200, "updated_at": 1612137600}
         "400":
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
   createAdminPortalLinkToken:
@@ -9797,7 +9826,7 @@ examples:
           application/json: {"errors": [{"message": "Invalid input", "long_message": "The input provided does not meet the requirements.", "code": "400_bad_request", "meta": {}}], "meta": {}}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Python SDK Changes:\n* `clerk.users.list()`: \n  *  `request` **Changed**\n  *  `response` **Changed** (Breaking ⚠️)\n  *  `error` **Changed**\n* `clerk.users.update()`:  `request.reset_client_trust` **Added**\n* `clerk.actor_tokens.create()`: \n  *  `request.actor.type` **Added**\n* `clerk.jwks.get_jwks()`:  `response.keys[].y` **Added**\n* `clerk.clients.list()`:  `response.[].revoked_at` **Added**\n* `clerk.clients.verify()`:  `response.revoked_at` **Added**\n* `clerk.clients.get()`:  `response.revoked_at` **Added**\n* `clerk.directories.list_groups()`: **Added**\n* `clerk.users.verify_password()`:  `error.status[429]` **Added**\n* `clerk.logs.list_types()`: **Added**\n* `clerk.users.verify_totp()`:  `error.status[429]` **Added**\n* `clerk.clients.revoke()`: **Added**\n* `clerk.agent_tasks.create()`: \n  *  `request` **Changed**\n  *  `response` **Changed**\n* `clerk.agent_tasks.revoke()`:  `response` **Changed**\n* `clerk.logs.list()`: \n  *  `request.end_user_facing_only` **Deprecated**\n* `clerk.logs.list_group_events()`: \n  *  `request.started_at` **Changed**\n  *  `error.status[404]` **Added**\n"
+releaseNotes: "## Python SDK Changes:\n* `clerk.sessions.revoke()`:  `request` **Changed**\n* `clerk.users.update()`:  `request` **Changed**\n* `clerk.instance_settings.get_o_auth_application_settings()`:  `response.revoke_oauth_grants_on_session_end` **Added**\n* `clerk.instance_settings.update_o_auth_application_settings()`: \n  *  `request.revoke_oauth_grants_on_session_end` **Added**\n  *  `response.revoke_oauth_grants_on_session_end` **Added**\n* `clerk.organizations.delete()`:  `error.status[409]` **Added**\n* `clerk.organization_domains.delete()`:  `error.status[422]` **Added**\n* `clerk.oauth_applications.list()`: \n  *  `request.client_id_metadata_document` **Added**\n  *  `response.data[]` **Changed**\n* `clerk.oauth_applications.create()`: \n  *  `request` **Changed**\n  *  `response` **Changed**\n* `clerk.oauth_applications.get()`:  `response` **Changed**\n* `clerk.oauth_applications.update()`:  `response` **Changed**\n* `clerk.oauth_applications.upload_logo()`: \n  *  `response` **Changed**\n  *  `error.status[422]` **Added**\n* `clerk.oauth_applications.rotate_secret()`: \n  *  `response` **Changed**\n  *  `error.status[422]` **Added**\n* `clerk.oauth_access_tokens.verify()`:  `response.union(1)` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json

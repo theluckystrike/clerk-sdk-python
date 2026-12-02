@@ -1132,6 +1132,7 @@ class Users(BaseSDK):
         password_hasher: Optional[str] = None,
         skip_password_checks: OptionalNullable[bool] = UNSET,
         sign_out_of_other_sessions: OptionalNullable[bool] = UNSET,
+        reset_device_trust: OptionalNullable[bool] = UNSET,
         reset_client_trust: OptionalNullable[bool] = UNSET,
         totp_secret: OptionalNullable[str] = UNSET,
         backup_codes: Optional[Iterable[str]] = None,
@@ -1193,9 +1194,10 @@ class Users(BaseSDK):
             Each of the supported hashers expects the incoming digest to be in a particular format. See the [Clerk docs](https://clerk.com/docs/references/backend/user/create-user) for more information.
         :param skip_password_checks: Set it to `true` if you're updating the user's password and want to skip any password policy settings check. This parameter can only be used when providing a `password`.
         :param sign_out_of_other_sessions: Set to `true` to sign out the user from all their active sessions once their password is updated. This parameter can only be used when providing a `password`.
-        :param reset_client_trust: When set to `true`, also clears Device Trust for the user on every client, whether or not the instance has Device Trust enabled.
-            The next sign-in by this user on any client counts as a new device: it can require a Device Trust challenge and trigger the new device email.
-            This parameter can only be used when providing a `password` and setting `sign_out_of_other_sessions` to `true`, otherwise a 422 is returned and the user is not updated.
+        :param reset_device_trust: When set to `true`, also forgets all of the user's devices.
+            The user's next sign-in on any device counts as a new device. It can require a Device Trust challenge, and Clerk can send the new device email.
+            This parameter can only be used when providing a `password` or `password_digest` and setting `sign_out_of_other_sessions` to `true`. Otherwise, a 422 is returned and the user is not updated.
+        :param reset_client_trust: Use `reset_device_trust` instead. The devices are forgotten when either parameter is `true`.
         :param totp_secret: In case TOTP is configured on the instance, you can provide the secret to enable it on the specific user without the need to reset it.
         :param backup_codes: If Backup Codes are configured on the instance, you can provide them to enable it on the specific user without the need to reset them.
         :param delete_self_enabled: If true, the user can delete themselves with the Frontend API.
@@ -1239,6 +1241,7 @@ class Users(BaseSDK):
                 password_hasher=password_hasher,
                 skip_password_checks=skip_password_checks,
                 sign_out_of_other_sessions=sign_out_of_other_sessions,
+                reset_device_trust=reset_device_trust,
                 reset_client_trust=reset_client_trust,
                 totp_secret=totp_secret,
                 backup_codes=utils.unmarshal(backup_codes, Optional[List[str]]),
@@ -1336,6 +1339,7 @@ class Users(BaseSDK):
         password_hasher: Optional[str] = None,
         skip_password_checks: OptionalNullable[bool] = UNSET,
         sign_out_of_other_sessions: OptionalNullable[bool] = UNSET,
+        reset_device_trust: OptionalNullable[bool] = UNSET,
         reset_client_trust: OptionalNullable[bool] = UNSET,
         totp_secret: OptionalNullable[str] = UNSET,
         backup_codes: Optional[Iterable[str]] = None,
@@ -1397,9 +1401,10 @@ class Users(BaseSDK):
             Each of the supported hashers expects the incoming digest to be in a particular format. See the [Clerk docs](https://clerk.com/docs/references/backend/user/create-user) for more information.
         :param skip_password_checks: Set it to `true` if you're updating the user's password and want to skip any password policy settings check. This parameter can only be used when providing a `password`.
         :param sign_out_of_other_sessions: Set to `true` to sign out the user from all their active sessions once their password is updated. This parameter can only be used when providing a `password`.
-        :param reset_client_trust: When set to `true`, also clears Device Trust for the user on every client, whether or not the instance has Device Trust enabled.
-            The next sign-in by this user on any client counts as a new device: it can require a Device Trust challenge and trigger the new device email.
-            This parameter can only be used when providing a `password` and setting `sign_out_of_other_sessions` to `true`, otherwise a 422 is returned and the user is not updated.
+        :param reset_device_trust: When set to `true`, also forgets all of the user's devices.
+            The user's next sign-in on any device counts as a new device. It can require a Device Trust challenge, and Clerk can send the new device email.
+            This parameter can only be used when providing a `password` or `password_digest` and setting `sign_out_of_other_sessions` to `true`. Otherwise, a 422 is returned and the user is not updated.
+        :param reset_client_trust: Use `reset_device_trust` instead. The devices are forgotten when either parameter is `true`.
         :param totp_secret: In case TOTP is configured on the instance, you can provide the secret to enable it on the specific user without the need to reset it.
         :param backup_codes: If Backup Codes are configured on the instance, you can provide them to enable it on the specific user without the need to reset them.
         :param delete_self_enabled: If true, the user can delete themselves with the Frontend API.
@@ -1443,6 +1448,7 @@ class Users(BaseSDK):
                 password_hasher=password_hasher,
                 skip_password_checks=skip_password_checks,
                 sign_out_of_other_sessions=sign_out_of_other_sessions,
+                reset_device_trust=reset_device_trust,
                 reset_client_trust=reset_client_trust,
                 totp_secret=totp_secret,
                 backup_codes=utils.unmarshal(backup_codes, Optional[List[str]]),
